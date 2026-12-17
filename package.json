@@ -1,0 +1,33 @@
+{
+  "name": "card-pick-saas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "실시간 소비별 최적 카드 혜택 추천 SaaS (Vite 7 Rollup + Vanilla Extract + Supabase + Vercel)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check --write ."
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "@vanilla-extract/css": "^1.17.2",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vanilla-extract/vite-plugin": "^5.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0"
+  }
+}
